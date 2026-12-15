@@ -2,7 +2,7 @@ import subprocess
 import pyautogui
 
 APP_MAP = {
-    "whatsapp": "explorer shell:AppsFolder\5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App",
+    "whatsapp": r"explorer shell:AppsFolder\5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App",
     "youtube": "https://www.youtube.com",
     "browser": "https://github.com",
 }
