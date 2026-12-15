@@ -1,4 +1,5 @@
 import subprocess
+import webbrowser
 import pyautogui
 
 APP_MAP = {
@@ -8,10 +9,13 @@ APP_MAP = {
 }
 
 def execute_pc_action(cmd_type: str, payload: dict) -> str:
-    arg = str(payload.get("arg", "")).lower()
+    arg = str(payload.get("arg", "")).lower().strip()
     if cmd_type == "open_app":
         target = APP_MAP.get(arg, arg)
-        subprocess.Popen(target, shell=True)
+        if target.startswith(("http://", "https://")):
+            webbrowser.open(target)
+        else:
+            subprocess.Popen(target, shell=True)
         return f"Opened PC target: {arg}"
     if cmd_type == "screenshot":
         snap = pyautogui.screenshot()
