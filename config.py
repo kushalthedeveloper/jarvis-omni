@@ -1,0 +1,8 @@
+import os
+
+SUPABASE_URL = os.getenv("SUPABASE_URL", "https://YOUR_PROJECT_ID.supabase.co")
+SUPABASE_KEY = os.getenv("SUPABASE_SERVICE_OR_ANON_KEY", "YOUR_SUPABASE_KEY")
+VOICE_PROFILE_PATH = os.getenv("VOICE_PROFILE_PATH", "owner_voiceprint.json")
+VOICE_THRESHOLD = float(os.getenv("VOICE_THRESHOLD", "0.92"))
+SAMPLE_RATE = 16000
+RECORD_SECONDS = 4

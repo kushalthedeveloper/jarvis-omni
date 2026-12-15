@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JARVIS Omni Control</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>JARVIS // OMNI COMMAND</h1>
+    <span id="auth-status" class="badge">Locked</span>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <h2>1. Owner & Voice Verification</h2>
+      <input id="email" type="email" placeholder="Owner Email" />
+      <input id="password" type="password" placeholder="Owner Password" />
+      <div class="row">
+        <button id="login-btn">Unlock Console</button>
+        <button id="rec-btn" class="accent">Record Voice (4s)</button>
+      </div>
+      <p id="voice-status" class="muted">Awaiting owner authentication...</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Remote Device Control</h2>
+      <select id="target-device">
+        <option value="phone">Android Phone</option>
+        <option value="pc">Windows PC</option>
+      </select>
+      <div class="btn-grid">
+        <button data-cmd="wake_unlock">Wake / Unlock</button>
+        <button data-cmd="open_app" data-arg="whatsapp">Open WhatsApp</button>
+        <button data-cmd="open_app" data-arg="youtube">Open YouTube</button>
+        <button data-cmd="play_game" data-arg="auto_train">Run Game Bot</button>
+        <button data-cmd="screenshot">Capture Screen</button>
+        <button data-cmd="lock_device" class="danger">Lock Device</button>
+      </div>
+    </section>
+
+    <section class="card wide">
+      <h2>3. AI Assistant & Creator</h2>
+      <div id="chat-log" class="log-box"></div>
+      <div class="row">
+        <input id="prompt-input" type="text" placeholder="Ask anything, build a site, or command devices..." />
+        <button id="send-btn" class="accent">Execute</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="auth.js"></script>
+  <script type="module" src="remote-ui.js"></script>
+  <script type="module" src="chat-ui.js"></script>
+</body>
+</html>
