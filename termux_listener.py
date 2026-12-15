@@ -3,8 +3,8 @@ import time
 from supabase import create_client
 from phone_actions import run_phone_action
 
-SUPABASE_URL = os.getenv("SUPABASE_URL", "https://YOUR_PROJECT_ID.supabase.co")
-SUPABASE_KEY = os.getenv("SUPABASE_ANON_KEY", "YOUR_SUPABASE_ANON_KEY")
+SUPABASE_URL = os.getenv("SUPABASE_URL", "https://ygoyovpqbgqlavasftpf.supabase.co")
+SUPABASE_KEY = os.getenv("SUPABASE_ANON_KEY", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlnb3lvdnBxYmdxbGF2YXNmdHBmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczNTI1NDcsImV4cCI6MjExMjkyODU0N30.JnFMW3E8vs14szO-hrSbKiJ1vGrPMM9xGK3P_L5nmBY")
 
 sb = create_client(SUPABASE_URL, SUPABASE_KEY)
 
