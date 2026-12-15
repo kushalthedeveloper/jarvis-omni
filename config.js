@@ -1,2 +1,2 @@
-export const SUPABASE_URL = "https://YOUR_PROJECT_ID.supabase.co";
-export const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+export const SUPABASE_URL = "https://ygoyovpqbgqlavasftpf.supabase.co";
+export const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlnb3lvdnBxYmdxbGF2YXNmdHBmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczNTI1NDcsImV4cCI6MjExMjkyODU0N30.JnFMW3E8vs14szO-hrSbKiJ1vGrPMM9xGK3P_L5nmBY";
